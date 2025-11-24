@@ -21,7 +21,6 @@ Lian Li is committed to delivering innovative infrastructure solutions that help
 
 **👉 The future of data center cooling is liquid.  
 Discover Lian Li’s solution today.**   # 🚀 Lian Li Data Center Liquid Cooling System
-### **LinkedIn Post (README Format)**
 
 
 As data centers evolve to support AI, cloud, and high-density computing, efficient cooling has become a mission-critical priority. Traditional air-cooling solutions are reaching their limits — and the future demands more.
