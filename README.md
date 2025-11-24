@@ -1,4 +1,3 @@
-# 🚀 Lian Li Data Center Liquid Cooling System  
 ### **LinkedIn Post (README Format)**
 
 As data centers evolve to support AI, cloud, and high-density computing, efficient cooling has become a mission-critical priority. Traditional air-cooling solutions are reaching their limits — and the future demands more.
